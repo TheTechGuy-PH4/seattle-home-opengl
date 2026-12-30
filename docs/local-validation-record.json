@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-29",
+  "environment": "Debian 13; GCC 14.2.0; OpenGL software renderer; local Xvfb TCP transport",
+  "results": [
+    {
+      "command": [
+        "$WORKSPACE/build-tools/python/cmake/data/bin/ctest",
+        "--test-dir",
+        "build",
+        "--output-on-failure"
+      ],
+      "returncode": 0,
+      "output": "Test project /workspace/scratch/8c8061fa3537/cs330-audit/build\n    Start 1: geometry_camera_options\n1/5 Test #1: geometry_camera_options ..........   Passed    0.01 sec\n    Start 2: command_help\n2/5 Test #2: command_help .....................   Passed    0.01 sec\n    Start 3: invalid_option\n3/5 Test #3: invalid_option ...................   Passed    0.01 sec\n    Start 4: missing_assets\n4/5 Test #4: missing_assets ...................   Passed    0.01 sec\n    Start 5: opengl_smoke\n5/5 Test #5: opengl_smoke .....................   Passed    0.92 sec\n\n100% tests passed out of 5\n\nTotal Test time (real) =   0.95 sec\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--hidden",
+        "--frames",
+        "3",
+        "--fixed-time",
+        "2",
+        "--view",
+        "overview",
+        "--screenshot",
+        "docs/screenshots/overview.png"
+      ],
+      "returncode": 0,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\nScene: 14 meshes, 10 textures; removed 10 exact duplicate triangles.\nScreenshot: docs/screenshots/overview.png\nRendered 3 frames successfully.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--hidden",
+        "--frames",
+        "3",
+        "--fixed-time",
+        "2",
+        "--view",
+        "front",
+        "--screenshot",
+        "docs/screenshots/front.png"
+      ],
+      "returncode": 0,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\nScene: 14 meshes, 10 textures; removed 10 exact duplicate triangles.\nScreenshot: docs/screenshots/front.png\nRendered 3 frames successfully.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--hidden",
+        "--frames",
+        "3",
+        "--fixed-time",
+        "2",
+        "--view",
+        "side",
+        "--screenshot",
+        "docs/screenshots/side.png"
+      ],
+      "returncode": 0,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\nScene: 14 meshes, 10 textures; removed 10 exact duplicate triangles.\nScreenshot: docs/screenshots/side.png\nRendered 3 frames successfully.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--hidden",
+        "--frames",
+        "3",
+        "--fixed-time",
+        "2",
+        "--view",
+        "overview",
+        "--orthographic",
+        "--screenshot",
+        "docs/screenshots/orthographic.png"
+      ],
+      "returncode": 0,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\nScene: 14 meshes, 10 textures; removed 10 exact duplicate triangles.\nScreenshot: docs/screenshots/orthographic.png\nRendered 3 frames successfully.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--smoke",
+        "--width",
+        "801",
+        "--height",
+        "603",
+        "--screenshot",
+        "$WORKSPACE/cs330-audit/build/odd-size.png"
+      ],
+      "returncode": 0,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\nScene: 14 meshes, 10 textures; removed 10 exact duplicate triangles.\nSmoke pixel check: 215309 non-background pixels.\nScreenshot: /workspace/scratch/8c8061fa3537/cs330-audit/build/odd-size.png\nRendered 3 frames successfully.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$WORKSPACE/cs330-audit/build/seattle-home",
+        "--assets",
+        "/tmp/tmpwnnut0jm/assets",
+        "--smoke"
+      ],
+      "returncode": 1,
+      "output": "OpenGL: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1\nRenderer: llvmpipe (LLVM 19.1.7, 256 bits)\n",
+      "stderr": "Seattle Home: Shader compilation failed: /tmp/tmpwnnut0jm/assets/shaders/scene.frag\n0:1(1): error: syntax error, unexpected NEW_IDENTIFIER\n\n"
+    }
+  ]
+}

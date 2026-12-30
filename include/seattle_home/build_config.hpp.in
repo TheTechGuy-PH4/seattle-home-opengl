@@ -1,0 +1,2 @@
+#pragma once
+#define SEATTLE_HOME_SOURCE_ASSETS "@CMAKE_CURRENT_SOURCE_DIR@/assets"

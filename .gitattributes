@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.aps binary
+/archive/coursework/** -text -whitespace
+/third_party/stb/** -text -whitespace

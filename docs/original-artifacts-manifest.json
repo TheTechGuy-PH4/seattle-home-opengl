@@ -1,0 +1,137 @@
+{
+  "source_commit": "2add512b623e79a763c33147e88869a9258befce",
+  "files": [
+    {
+      "path": "CS330 Project.aps",
+      "bytes": 1364,
+      "sha256": "c44da1d29fb746b932a42ed64fa233a77107c79df2351c89f2e05a93eb101501",
+      "preserved_path": "archive/coursework/CS330 Project.aps"
+    },
+    {
+      "path": "CS330 Project.cpp",
+      "bytes": 89120,
+      "sha256": "7402c23adc847f028b8ab9992d7b85fbd40816bd5a7ea9c058c521687baec2db",
+      "preserved_path": "archive/coursework/CS330 Project.cpp"
+    },
+    {
+      "path": "CS330 Project.rc",
+      "bytes": 1333,
+      "sha256": "ca7561f584a37f63732343d68c784826f0fb55a0e4f2ed8d1a785cbe6934f552",
+      "preserved_path": "archive/coursework/CS330 Project.rc"
+    },
+    {
+      "path": "CS330 Project.sln",
+      "bytes": 1446,
+      "sha256": "274242d3018b76ff5098e0c1ab4d69b698181d2c20417be1ef038c0974b838cb",
+      "preserved_path": "archive/coursework/CS330 Project.sln"
+    },
+    {
+      "path": "CS330 Project.vcxproj",
+      "bytes": 8761,
+      "sha256": "1d2459a287774ab2777b812367fc4abcb43b45261554b15aecbbd05fe4daae6b",
+      "preserved_path": "archive/coursework/CS330 Project.vcxproj"
+    },
+    {
+      "path": "CS330 Project.vcxproj.filters",
+      "bytes": 2838,
+      "sha256": "33c1d639005d4bafa6cd708ab4046d02ccc6351e2399c7729586bd4bd0a89de0",
+      "preserved_path": "archive/coursework/CS330 Project.vcxproj.filters"
+    },
+    {
+      "path": "CS330 Project.vcxproj.user",
+      "bytes": 168,
+      "sha256": "c06a75b13f855a94d46616796e024c52b499f8f92cf00ccb571ddbc6ff574676",
+      "preserved_path": "archive/coursework/CS330 Project.vcxproj.user"
+    },
+    {
+      "path": "DownStairRestRoomWindow.jpg",
+      "bytes": 1098,
+      "sha256": "6e61fa4b4d196a6eccb86d191b168b35c2d947e8f99c5833d329f0eb271be9c4",
+      "preserved_path": "archive/coursework/DownStairRestRoomWindow.jpg"
+    },
+    {
+      "path": "Driveway.jpg",
+      "bytes": 7194,
+      "sha256": "aa01368f9659289bcedb223fd37e39d0d1f2bc2e75dc561a37bb7c4488fdccc0",
+      "preserved_path": "archive/coursework/Driveway.jpg"
+    },
+    {
+      "path": "Fence.jpg",
+      "bytes": 3059,
+      "sha256": "0aa1f7f3336f2e1a5c38c998200146c82e81264afd43969f7c5348c8337ad3ab",
+      "preserved_path": "archive/coursework/Fence.jpg"
+    },
+    {
+      "path": "FrontDoor.jpg",
+      "bytes": 13524,
+      "sha256": "4ea77021107c106f67ec9898fa4b5f0bf8f4299fa57a7805ec6abc65812e1cf0",
+      "preserved_path": "archive/coursework/FrontDoor.jpg"
+    },
+    {
+      "path": "Garage.jpg",
+      "bytes": 9706,
+      "sha256": "3a212e0f27c5e7d6113343ef1ae68e9bed31c4f7f53248af03e549b3a727b801",
+      "preserved_path": "archive/coursework/Garage.jpg"
+    },
+    {
+      "path": "House Texture.jpg",
+      "bytes": 2134,
+      "sha256": "dec4de0c74c13f10edd8e249a56255f87b8263f718bd1199b34c251f6e87e9af",
+      "preserved_path": "archive/coursework/House Texture.jpg"
+    },
+    {
+      "path": "House Texture.png",
+      "bytes": 2134,
+      "sha256": "dec4de0c74c13f10edd8e249a56255f87b8263f718bd1199b34c251f6e87e9af",
+      "preserved_path": "archive/coursework/House Texture.png"
+    },
+    {
+      "path": "Kentucky Bluegrass Lawn.jpg",
+      "bytes": 79658,
+      "sha256": "960a58cd809c1662e6f9337f6660651387dc22daf89412ef931d9709be43224e",
+      "preserved_path": "archive/coursework/Kentucky Bluegrass Lawn.jpg"
+    },
+    {
+      "path": "OfficeWindow.jpg",
+      "bytes": 2950,
+      "sha256": "652cd2e57c718b3859d943de4477087471e9e5d58c93809535f521e631536637",
+      "preserved_path": "archive/coursework/OfficeWindow.jpg"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1461,
+      "sha256": "1c5bb2014cc8ada6712bf773a2f44234752857753608f460d5e1d555e4f0b076",
+      "preserved_path": "archive/coursework/README.md"
+    },
+    {
+      "path": "RightLeftHouseTexture.jpg",
+      "bytes": 1339,
+      "sha256": "8ca62d5d45f9ee7d897754f814fa897b23ddc129d6c3f28768be0d7468aa07fd",
+      "preserved_path": "archive/coursework/RightLeftHouseTexture.jpg"
+    },
+    {
+      "path": "Roof Tile.jpg",
+      "bytes": 151193,
+      "sha256": "6ef8237a9cb176769f4d6729ca14b7fe5b9e6f821dfacb1f8a0d05f55a0277e9",
+      "preserved_path": "archive/coursework/Roof Tile.jpg"
+    },
+    {
+      "path": "Side House Texture.jpg",
+      "bytes": 2842,
+      "sha256": "e5aa78916b73281b07508c946ead798ab267a2309abf8b3c5d640a28bd193ca8",
+      "preserved_path": "archive/coursework/Side House Texture.jpg"
+    },
+    {
+      "path": "TopHouseWindowTexture.jpg",
+      "bytes": 4902,
+      "sha256": "d3519c4100ae1e709dec36293423781cb83b1e9db180de87ddec742977985b4a",
+      "preserved_path": "archive/coursework/TopHouseWindowTexture.jpg"
+    },
+    {
+      "path": "resource.h",
+      "bytes": 407,
+      "sha256": "1be1d39952cfbca70acd90efed730921d51f4d0c4b5ed458a0fa9ff635f91b6a",
+      "preserved_path": "archive/coursework/resource.h"
+    }
+  ]
+}

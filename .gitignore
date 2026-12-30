@@ -1,0 +1,22 @@
+/build*/
+/out/
+/.vs/
+/.vscode/
+/vcpkg_installed/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+__pycache__/
+.env
+.env.*
+!.env.example
+.DS_Store
+# Historical coursework is deliberately preserved and already tracked.
+!/archive/coursework/**

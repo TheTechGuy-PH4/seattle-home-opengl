@@ -1,0 +1,124 @@
+{
+  "original_commit": "2add512b623e79a763c33147e88869a9258befce",
+  "original_files_verified": 22,
+  "active_meshes": 14,
+  "original_triangles": 129,
+  "exact_duplicate_triangles_removed": 10,
+  "maintained_triangles": 119,
+  "meshes": [
+    {
+      "name": "garage shell",
+      "vertices": 8,
+      "triangles": 12,
+      "duplicates_removed": 0,
+      "texture": "House Texture.jpg",
+      "texture_sha256": "dec4de0c74c13f10edd8e249a56255f87b8263f718bd1199b34c251f6e87e9af"
+    },
+    {
+      "name": "lower roof",
+      "vertices": 6,
+      "triangles": 8,
+      "duplicates_removed": 2,
+      "texture": "Roof Tile.jpg",
+      "texture_sha256": "6ef8237a9cb176769f4d6729ca14b7fe5b9e6f821dfacb1f8a0d05f55a0277e9"
+    },
+    {
+      "name": "lawn",
+      "vertices": 4,
+      "triangles": 2,
+      "duplicates_removed": 1,
+      "texture": "Kentucky Bluegrass Lawn.jpg",
+      "texture_sha256": "960a58cd809c1662e6f9337f6660651387dc22daf89412ef931d9709be43224e"
+    },
+    {
+      "name": "driveway",
+      "vertices": 4,
+      "triangles": 2,
+      "duplicates_removed": 1,
+      "texture": "Driveway.jpg",
+      "texture_sha256": "aa01368f9659289bcedb223fd37e39d0d1f2bc2e75dc561a37bb7c4488fdccc0"
+    },
+    {
+      "name": "entrance shell",
+      "vertices": 8,
+      "triangles": 13,
+      "duplicates_removed": 0,
+      "texture": "House Texture.jpg",
+      "texture_sha256": "dec4de0c74c13f10edd8e249a56255f87b8263f718bd1199b34c251f6e87e9af"
+    },
+    {
+      "name": "upper house",
+      "vertices": 8,
+      "triangles": 11,
+      "duplicates_removed": 0,
+      "texture": "Side House Texture.jpg",
+      "texture_sha256": "e5aa78916b73281b07508c946ead798ab267a2309abf8b3c5d640a28bd193ca8"
+    },
+    {
+      "name": "right wall",
+      "vertices": 10,
+      "triangles": 14,
+      "duplicates_removed": 2,
+      "texture": "RightLeftHouseTexture.jpg",
+      "texture_sha256": "8ca62d5d45f9ee7d897754f814fa897b23ddc129d6c3f28768be0d7468aa07fd"
+    },
+    {
+      "name": "left wall",
+      "vertices": 10,
+      "triangles": 14,
+      "duplicates_removed": 2,
+      "texture": "RightLeftHouseTexture.jpg",
+      "texture_sha256": "8ca62d5d45f9ee7d897754f814fa897b23ddc129d6c3f28768be0d7468aa07fd"
+    },
+    {
+      "name": "upper roof",
+      "vertices": 12,
+      "triangles": 13,
+      "duplicates_removed": 0,
+      "texture": "Roof Tile.jpg",
+      "texture_sha256": "6ef8237a9cb176769f4d6729ca14b7fe5b9e6f821dfacb1f8a0d05f55a0277e9"
+    },
+    {
+      "name": "upper windows",
+      "vertices": 8,
+      "triangles": 6,
+      "duplicates_removed": 0,
+      "texture": "TopHouseWindowTexture.jpg",
+      "texture_sha256": "d3519c4100ae1e709dec36293423781cb83b1e9db180de87ddec742977985b4a"
+    },
+    {
+      "name": "front steps",
+      "vertices": 14,
+      "triangles": 12,
+      "duplicates_removed": 2,
+      "texture": "Driveway.jpg",
+      "texture_sha256": "aa01368f9659289bcedb223fd37e39d0d1f2bc2e75dc561a37bb7c4488fdccc0"
+    },
+    {
+      "name": "front door",
+      "vertices": 4,
+      "triangles": 3,
+      "duplicates_removed": 0,
+      "texture": "FrontDoor.jpg",
+      "texture_sha256": "4ea77021107c106f67ec9898fa4b5f0bf8f4299fa57a7805ec6abc65812e1cf0"
+    },
+    {
+      "name": "garage door",
+      "vertices": 4,
+      "triangles": 3,
+      "duplicates_removed": 0,
+      "texture": "Garage.jpg",
+      "texture_sha256": "3a212e0f27c5e7d6113343ef1ae68e9bed31c4f7f53248af03e549b3a727b801"
+    },
+    {
+      "name": "office windows",
+      "vertices": 8,
+      "triangles": 6,
+      "duplicates_removed": 0,
+      "texture": "OfficeWindow.jpg",
+      "texture_sha256": "652cd2e57c718b3859d943de4477087471e9e5d58c93809535f521e631536637"
+    }
+  ],
+  "used_textures": 10,
+  "marker": "Separate eight-vertex / 36-index cube; not part of the preserved house geometry."
+}

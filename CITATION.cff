@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this educational graphics project, cite the software and retain applicable third-party notices."
+type: software
+title: "Seattle Home: OpenGL Architectural Scene"
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: "https://github.com/TheTechGuy-PH4/CS330"
+abstract: "A maintained C++ OpenGL exterior scene based on the author's former Seattle home, preserving original undergraduate coursework with a portable build and validated rendering workflow."
+keywords:
+  - OpenGL
+  - C++
+  - computer graphics
+  - architectural visualization
