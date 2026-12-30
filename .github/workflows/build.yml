@@ -25,6 +25,15 @@ jobs:
       - uses: actions/checkout@v7
       - name: Verify preserved originals and scene data
         run: python scripts/audit_project.py
+      - name: Prepare pinned vcpkg checkout
+        shell: pwsh
+        run: |
+          $baseline = "5b8ceba742fd2e081353562aa736febf128e939e"
+          git -C "$env:VCPKG_INSTALLATION_ROOT" fetch --depth 1 origin $baseline
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git -C "$env:VCPKG_INSTALLATION_ROOT" checkout --detach $baseline
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & "$env:VCPKG_INSTALLATION_ROOT/bootstrap-vcpkg.bat" -disableMetrics
       - name: Configure with vcpkg
         shell: pwsh
         run: cmake -S . -B build -A x64 "-DCMAKE_TOOLCHAIN_FILE=$env:VCPKG_INSTALLATION_ROOT/scripts/buildsystems/vcpkg.cmake"

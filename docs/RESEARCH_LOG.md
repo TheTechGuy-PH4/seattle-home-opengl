@@ -37,3 +37,11 @@ Maintained revision date: 2026-12-29.
 ## Interpretation
 
 The revision establishes a buildable, inspectable and tested educational graphics project. It does not establish original-run pixel equivalence, measured performance improvement, building accuracy, or photorealistic rendering. The original normals and surface approximations remain documented limitations. No street address is added and no unverified texture license is invented.
+
+## Windows CI dependency checkout correction
+
+The first Windows workflow passed original-file and scene-data verification, then
+failed during CMake configuration because the runner's preinstalled vcpkg checkout
+did not contain the pinned baseline object. The workflow now explicitly fetches and
+checks out the pinned vcpkg commit and bootstraps its matching tool before configuring.
+This changes dependency provisioning; house geometry and rendering code are unchanged.

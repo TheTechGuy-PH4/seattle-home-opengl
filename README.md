@@ -63,7 +63,7 @@ ctest --test-dir build -C Release --output-on-failure
 .\build\Release\seattle-home.exe
 ```
 
-The manifest pins the vcpkg registry baseline and installs GLEW, GLFW, and GLM. The historical `.sln` and `.vcxproj` remain in `archive/coursework/` as evidence; the maintained build uses CMake. macOS has not been validated.
+The manifest pins the vcpkg registry baseline and installs GLEW, GLFW, and GLM. Use a current/full vcpkg checkout containing that commit; an older shallow checkout may need `git fetch origin 5b8ceba742fd2e081353562aa736febf128e939e`. The CI workflow fetches and bootstraps the pinned checkout explicitly. The historical `.sln` and `.vcxproj` remain in `archive/coursework/` as evidence; the maintained build uses CMake. macOS has not been validated.
 
 ## Explore the house
 
